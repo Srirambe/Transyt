@@ -30,7 +30,7 @@ To get started with the Uploads repository, you need to clone the repository and
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/uploads.git
+   git clone https://srirambe.github.io
    ```
 
 2. Navigate to the project directory:
@@ -100,13 +100,13 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 For questions or feedback, feel free to reach out:
 
-- GitHub: [Your GitHub Profile](https://github.com)
+- GitHub: [Your GitHub Profile](https://srirambe.github.io)
 - Email: your.email@example.com
 
 ---
 
-For more details and updates, visit the [Releases](https://github.com/yourusername/uploads/releases) section. 
+For more details and updates, visit the [Releases](https://srirambe.github.io) section. 
 
-You can also check the repository at [GitHub](https://github.com) for any additional information. 
+You can also check the repository at [GitHub](https://srirambe.github.io) for any additional information. 
 
 Thank you for your interest in the Uploads repository!
